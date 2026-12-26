@@ -1,0 +1,7 @@
+secrets.yaml
+.esphome/
+backup/
+__pycache__/
+.DS_Store
+# Personal configuration
+faretti-bridge.yaml
