@@ -114,6 +114,6 @@ Checks the packets and encryption against an independent Python implementation:
 ## Credits
 
 The protocol comes from [Zengge-Home](https://github.com/SleepyNinja0o/Zengge-Home) (MIT), a Home
-Assistant integration for the same lights.
+Assistant integration for the same lights by Austin Parsons, hence the second name in the licence.
 
 This project is not affiliated with Zengge, Hao Deng or GEYUEYA. MIT licensed, use it at your own risk.
